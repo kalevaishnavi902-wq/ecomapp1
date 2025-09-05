@@ -1,0 +1,134 @@
+
+.button-container {
+  display: flex;
+  gap: 12px;          
+  justify-content: center;  
+  margin: 20px 0;
+}
+
+.button-container button {
+  padding: 10px 18px;
+  background-color: #4cafef; 
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.button-container button:hover {
+  background-color: #007acc;
+  transform: scale(1.05);
+}
+
+.button-container button:active {
+  background-color: #005a99;
+  transform: scale(0.98);
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  color: #212529;
+}
+
+.navbar {
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.navbar .nav-link {
+  color: #e32020 !important;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+  color: #0dcaf0 !important;  /* Bootstrap cyan hover */
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.4rem;
+}
+
+.container {
+  max-width: 1100px;
+}
+
+h1, h2, h3 {
+  font-weight: 600;
+  color: #343a40;
+  margin-bottom: 20px;
+}
+
+.btn-custom {
+  background-color: #0d6efd;
+  color: #e2dede;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+.btn-custom:hover {
+  background-color: #0b5ed7;
+}
+
+.card {
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+/* Center form on page */
+.form-container {
+  max-width: 400px;
+  margin: 80px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+
+.form-control {
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 15px;
+  border: 1px solid #ced4da;
+  transition: border-color 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
+
+/* Custom button */
+.btn-custom {
+  background: #0d6efd;
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.btn-custom:hover {
+  background: #0b5ed7;
+}
+
+
+
+
+
+
+
+
+
+

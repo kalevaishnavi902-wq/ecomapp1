@@ -1,0 +1,44 @@
+{
+    "products": [
+        {
+            "avatar_url": "https://th.bing.com/th/id/OIP.dm1U8F0H1rgRsyp-fqDYuwHaKX?w=64&h=64&c=1&rs=1&qlt=70&r=0&o=7&dpr=1.3&pid=InlineBlock&rm=3",
+            "id": 1,
+            "name": "iPhone 14",
+            "price": 120000,
+            "category": "mobile",
+            "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa facere obcaecati reprehenderit ea blanditiis amet doloribus quis, earum provident ducimus dicta debitis voluptatem fugiat dolor repudiandae cupiditate perferendis perspiciatis. Animi."
+        },
+        {
+            "avatar_url": "https://th.bing.com/th/id/OIP.mraRfdAvG0JglLeIf1-ShgHaFj?w=250&h=187&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
+            "id": 2,
+            "name": "Samsung S23 Ultra",
+            "price": 124000,
+            "category": "mobile",
+            "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa facere obcaecati reprehenderit ea blanditiis amet doloribus quis, earum provident ducimus dicta debitis voluptatem fugiat dolor repudiandae cupiditate perferendis perspiciatis. Animi."
+        },
+        {
+             "avatar_url": "https://th.bing.com/th/id/OIP.5jVRkirfxMHI22dUkchRIgHaE8?w=298&h=199&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
+            "id": 3,
+            "name": "LG TV",
+            "price": 24000,
+            "category": "tv",
+            "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa facere obcaecati reprehenderit ea blanditiis amet doloribus quis, earum provident ducimus dicta debitis voluptatem fugiat dolor repudiandae cupiditate perferendis perspiciatis. Animi."
+        },
+        {
+            "avatar_url": "https://th.bing.com/th/id/OIP.JpM0NjupVeaHdCkotj4teQHaE8?w=258&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
+            "id": 4,
+            "name": "iWatch",
+            "price": 30000,
+            "category": "watch",
+            "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa facere obcaecati reprehenderit ea blanditiis amet doloribus quis, earum provident ducimus dicta debitis voluptatem fugiat dolor repudiandae cupiditate perferendis perspiciatis. Animi."
+        },
+        {
+            "avatar_url": "https://th.bing.com/th/id/OIP.refHGsPKeLhmjaM1vOAdtgHaKe?w=153&h=217&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
+            "id": 5,
+            "name": "Samsung Washing Machine",
+            "price": 35000,
+            "category": "washing_machine",
+            "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa facere obcaecati reprehenderit ea blanditiis amet doloribus quis, earum provident ducimus dicta debitis voluptatem fugiat dolor repudiandae cupiditate perferendis perspiciatis. Animi."
+        }
+    ]
+}
